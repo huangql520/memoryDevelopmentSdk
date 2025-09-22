@@ -1,18 +1,61 @@
 {
   "name": "memory-monitor-sdk",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "A powerful JavaScript memory monitoring SDK for Web and mobile applications. Features real-time monitoring, data visualization, automatic reporting, and memory leak detection.",
+  "main": "dist/memory-monitor.es.js",
+  "module": "dist/memory-monitor.es.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "directories": {
     "example": "examples"
   },
   "scripts": {
     "build": "vite build",
     "dev": "vite",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "memory",
+    "monitoring",
+    "performance",
+    "memory-leak",
+    "sdk",
+    "typescript",
+    "web-performance",
+    "mobile-performance",
+    "memory-analysis",
+    "performance-tools",
+    "browser-memory",
+    "memory-visualization",
+    "real-time-monitoring"
+  ],
+  "author": {
+    "name": "huangql520",
+    "url": "https://github.com/huangql520"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/huangql520/memoryDevelopmentSdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/huangql520/memoryDevelopmentSdk/issues"
+  },
+  "homepage": "https://github.com/huangql520/memoryDevelopmentSdk#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "Chrome >= 60"
+  ],
   "devDependencies": {
     "@types/node": "^24.5.2",
     "typescript": "^5.9.2",
@@ -22,5 +65,7 @@
     "html-minifier-terser": "^7.2.0"
   },
   "dependencies": {},
-  "description": ""
+  "publishConfig": {
+    "access": "public"
+  }
 }
