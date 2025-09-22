@@ -4,7 +4,7 @@
   "description": "A powerful JavaScript memory monitoring SDK for Web and mobile applications. Features real-time monitoring, data visualization, automatic reporting, and memory leak detection.",
   "main": "dist/memory-monitor.es.js",
   "module": "dist/memory-monitor.es.js",
-  "types": "dist/types/index.d.ts",
+  "types": "dist/memory-monitor.d.ts",
   "files": [
     "dist",
     "README.md"
