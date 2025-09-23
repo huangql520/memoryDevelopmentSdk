@@ -2,9 +2,16 @@
   "name": "memory-monitor-sdk",
   "version": "1.0.1",
   "description": "A powerful JavaScript memory monitoring SDK for Web and mobile applications. Features real-time monitoring, data visualization, automatic reporting, and memory leak detection.",
-  "main": "dist/memory-monitor.es.js",
+  "main": "dist/memory-monitor.cjs.js",
   "module": "dist/memory-monitor.es.js",
   "types": "dist/memory-monitor.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/memory-monitor.es.js",
+      "require": "./dist/memory-monitor.cjs.js",
+      "types": "./dist/memory-monitor.d.ts"
+    }
+  },
   "files": [
     "dist",
     "README.md"
